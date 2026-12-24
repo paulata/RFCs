@@ -1,0 +1,37 @@
+## classify_cxx (torch-spyre 138377ae, regex fixed)
+113 commits touching torch_spyre/csrc since 2026-09-21
+  more_than_bodies: 66
+  header: 52
+  body_only: 47
+  new_fn: 36
+  new_file: 3
+## import_closure
+functions followed in __init__.py: ['_autoload', '_autoload_impl', '_load', 'make_spyre_module']
+torch_spyre modules: 148; loaded by `import torch` (static, module-level): 79
+## leg_cost
+275 configs, 29018 cases, 523 min (generated 2026-12-11T07:19:13Z)
+tests kept | configs run | config minutes run
+        1% |         38% |               73%
+        5% |         69% |               93%
+       10% |         82% |               97%
+       25% |         93% |               99%
+       50% |         98% |              100%
+## count_junit (nightly 50951408824)
+xml files 139 testcases 36824
+classname kind {'oot_wrapper': 20770, 'other': 16054}
+status {'passed': 35167, 'skipped': 1625, 'failure': 32}
+## commit mix
+commits 1146
+touch category (commits): {'py_tests': 814, 'py_product': 616, 'docs': 356, 'test_config': 242, 'py_ext': 141, 'ci': 127, 'other': 125, 'cxx': 113, 'py_other': 47, 'build': 23, 'runner_sh': 10, 'cxx_other': 4}
+only non-py/non-cxx files: 123 10.7%
+touch >=1 non-py/non-cxx file: 641 55.9%
+docs-only: 18 1.6%
+touch torch_spyre/*.py: 616 53.8%
+other file kinds: [('*.yaml', 306), ('*.json', 201), ('*.sql', 186), ('*.pyi', 19), ('*.mk', 10), ('CODEOWNERS', 7), ('*.tsv', 6), ('*.gitignore', 4), ('skills', 2), ('*.txt', 2), ('*.pin', 2), ('*.xml', 2)]
+touch CI/build/runner/test-config: 372 32.5%
+only torch_spyre py + tests py + docs: 556 48.5%
+cxx without product py: 83
+140 card jobs; median 334 s
+10 s fixed: over 5% on 48 of 140 jobs; 2.6% of all card-job time
+20 s fixed: over 5% on 80 of 140 jobs; 5.2% of all card-job time
+30 s fixed: over 5% on 110 of 140 jobs; 7.8% of all card-job time

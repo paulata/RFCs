@@ -1,0 +1,135 @@
+# X14 raw output (2026-12-24T13:06Z). torch-spyre clone HEAD 138377ae
+
+## A. config selection: evidence/data/x14_configs.py repo/ts-shallow
+repo HEAD 138377ae; nightly matrix jobs (torch_spyre_tests, regression): 97
+dir                    total nightly  push push-only neither regr-label
+(top)                      1       0     0         0       1          1
+distributed_tests         23      23    23         0       0         23
+model_ops_tests           24      19    24         5       0          0
+torch_spyre_tests        297     294   296         2       1        294
+upstream_tests             5       0     5         5       0          0
+upstream_tests_beta       53       0    43        43      10          0
+TOTAL                    403     336   391        55      12        318
+listed in a workflow but no file: []
+torch_spyre_tests configs run on push but not nightly: ['torch_spyre_tests/inductor/test_frontend_timing_workloads_config.yaml', 'torch_spyre_tests/test_spyre_profiler_config.yaml']
+torch_spyre_tests configs in neither: ['torch_spyre_tests/test_split_execution_trace_config.yaml']
+
+## B1. push-to-main and nightly GHA runs with v2 case rows (evidence/data/x14_runmap_cte.sql + run_case_counters), runs started >= 2026-10-09
+wf                      trig      result     runs  with_cases  shas  shas_with
+model_ops_tests.yaml    push      success     283     261       283    261
+model_ops_tests.yaml    push      cancelled   250       0       249      0
+model_ops_tests.yaml    push      failure     137     127       137    127
+runtests_nightly.yaml   schedule  failure      67       0        59      0
+runtests_nightly.yaml   schedule  (none)        1       0         1      0
+torch_spyre_tests.yaml  push      cancelled   426      68       425     68
+torch_spyre_tests.yaml  push      failure     249     235       249    235
+torch_spyre_tests.yaml  push      success       4       4         4      4
+upstream_tests.yaml     push      success     501     478       501    478
+upstream_tests.yaml     push      cancelled   148       0       148      0
+upstream_tests.yaml     push      failure      21      14        21     14
+upstream_tests_beta     push      cancelled   289       0       289      0
+upstream_tests_beta     push      success     237       0       237      0
+upstream_tests_beta     push      failure     143       0       143      0
+tiers with rows (all since 2026-09-21): model_ops_tests trunk 388 legs/388 shas; torch_spyre_tests trunk 607 legs/307 shas, 19.5M case rows; upstream_tests trunk 492 legs/492 shas. No rows for any nightly run under any tier.
+Run-id formula check: uuid5(NS,'gha|50955598154|x86_64|trunk') = bad905ab-6df5-54d1-9612-60f8e12d7360 = artifact_results run_id for run_url .../runs/50955598154 (test_type trunk).
+
+## B2. failing (test, sha) states on push-to-main trunk (evidence/data/x14_regressions.sql, first version without calibration/RAS/xdist patterns)
+prev  infra  earlier_fail  n     cases  shas
+F     -      1             2873  74     185    (already failing: pre-existing)
+P     -      0             412   412    15
+(none)-      0             71    71     16     (first observation: no earlier pass)
+P     -      1             11    5      9
+total F states 3367; prev pass (P or X) = 423
+
+## B3. prev-pass groups (x14_regressions.sql final tail) -> evidence/out/x14_regressions_groups.tsv
+sha8	date	wf	src	infra	recur	n	example
+16564bdb	2026-10-09	torch_spyre_tests.yaml	test_coarse_tile_e2e_config.xml		0	1	test_flash_v3_tile_H
+4c8d8f0e	2026-10-13	torch_spyre_tests.yaml	test_spyre_profiler_config.xml	infra?:xdist-worker-crash	0	1	test_memory_timeline_no_id_spyre_spyre
+2f567224	2026-10-23	upstream_tests.yaml	test_view_ops_config.xml		0	4	test_tensor_split_indices_spyre_int64
+799113fd	2026-10-23	torch_spyre_tests.yaml	test_inductor_ops_misc_shape_b_config.xml		0	6	test_unbind_2d_dim1_spyre
+1f154ec6	2026-11-03	torch_spyre_tests.yaml	test_spyre_profiler_config.xml	infra?:xdist-worker-crash	1	3	test_event_list_spyre
+6859a889	2026-11-09	torch_spyre_tests.yaml	test_fp8_quantize_dequantize_config.xml		0	1	test_output_4d_activation_shapes[2x8x64x64]
+9a222947	2026-11-11	torch_spyre_tests.yaml	test_span_overflow_gate_config.xml		0	1	test_the_generated_code_is_deterministic_after_normalising[pointwise_chain]
+9a45265b	2026-11-18	torch_spyre_tests.yaml	test_span_overflow_loop_terms_config.xml		0	1	test_the_kernel_text_equals_the_legacy_lowerings_modulo_names[pointwise_chain]
+c0e5df86	2026-11-18	torch_spyre_tests.yaml	test_span_overflow_gate_config.xml		1	1	test_the_generated_code_is_deterministic_after_normalising[pointwise_chain]
+424f18d2	2026-11-18	torch_spyre_tests.yaml	test_span_overflow_loop_terms_config.xml		1	1	test_the_kernel_text_equals_the_legacy_lowerings_modulo_names[pointwise_chain]
+7a9a4c31	2026-11-19	torch_spyre_tests.yaml	test_span_overflow_gate_config.xml		1	1	test_the_generated_code_is_deterministic_after_normalising[pointwise_chain]
+ba5ff21b	2026-11-19	torch_spyre_tests.yaml	test_scaled_bmm_shapes_config.xml		0	1	test_shapes[4d_global_prefill_qk_1x16x24x512x24-cores3]
+ba5ff21b	2026-11-19	torch_spyre_tests.yaml	test_span_overflow_gate_config.xml		1	1	test_the_generated_code_is_deterministic_after_normalising[pointwise_chain]
+ef9133f8	2026-11-20	torch_spyre_tests.yaml	test_loop_index_advance_config.xml		0	25	test_the_index_gives_the_kernels_advance[paged_gather_nested]
+ef9133f8	2026-11-20	torch_spyre_tests.yaml	test_span_overflow_gate_config.xml		1	1	test_the_generated_code_is_deterministic_after_normalising[pointwise_chain]
+7dd6ab31	2026-11-21	torch_spyre_tests.yaml	test_span_overflow_gate_config.xml		1	1	test_the_generated_code_is_deterministic_after_normalising[pointwise_chain]
+1beaa06f	2026-11-22	torch_spyre_tests.yaml	test_span_overflow_gate_config.xml		1	1	test_the_generated_code_is_deterministic_after_normalising[pointwise_chain]
+300378db	2026-11-28	torch_spyre_tests.yaml	test_spyre_profiler_config.xml	infra:calibration	1	3	test_event_list_spyre
+b079c9fd	2026-11-30	torch_spyre_tests.yaml	test_indirect_access_gather_values_2_config.xml	infra:calibration	0	285	test_api_repeat_interleave[eager]
+10d8413e	2026-12-02	torch_spyre_tests.yaml	test_allreduce.xml	infra:calibration	0	21	test_allreduce_scalar_bfloat16_async_op_False
+d2e9ff05	2026-12-07	model_ops_tests.yaml	gpt-oss-20b.xml		0	1	test_model_ops_db_torch_max__84783444_spyre_bfloat16
+30978144	2026-12-16	model_ops_tests.yaml	gemma-4-26B-A4B-it.xml		0	1	test_model_ops_db_torch_histc__66187965_spyre_int32
+05c3fedf	2026-12-18	torch_spyre_tests.yaml	test_all_gather_single.xml	infra:device-ras	0	33	test_all_gather_coalesced_async_op_True
+05c3fedf	2026-12-18	torch_spyre_tests.yaml	test_gather_single.xml	infra:device-ras	0	25	test_gather_single_shape0_float16_root_last_async_op_True
+05c3fedf	2026-12-18	torch_spyre_tests.yaml	test_shared_host_pool.xml	infra:device-ras	0	3	test_cross_process_stale_descriptor_spyre
+
+## B4. mapping to configs: evidence/data/x14_map_regressions.py
+sha8     date       kind         n  config                                                                  nightly@HEAD nightly@sha
+16564bdb 2026-10-09 new          1  torch_spyre_tests/inductor/test_coarse_tile_e2e_config.yaml             no           yes
+4c8d8f0e 2026-10-13 ambiguous    1  torch_spyre_tests/test_spyre_profiler_config.yaml                       no           no (labels ['trunk'])
+2f567224 2026-10-23 new          4  upstream_tests/test_view_ops_config.yaml                                no           no (directory never in the nightly)
+799113fd 2026-10-23 new          6  torch_spyre_tests/inductor/test_inductor_ops_misc_shape_b_config.yaml   yes          yes
+1f154ec6 2026-11-03 ambiguous    3  torch_spyre_tests/test_spyre_profiler_config.yaml                       no           no (labels ['trunk'])
+6859a889 2026-11-09 new          1  torch_spyre_tests/inductor/test_fp8_quantize_dequantize_config.yaml     yes          yes
+9a222947 2026-11-11 new          1  torch_spyre_tests/inductor/test_span_overflow_gate_config.yaml          yes          no (labels ['unit', 'trunk'])
+9a45265b 2026-11-18 new          1  torch_spyre_tests/inductor/test_span_overflow_loop_terms_config.yaml    yes          no (labels ['unit', 'trunk'])
+c0e5df86 2026-11-18 recurring    1  torch_spyre_tests/inductor/test_span_overflow_gate_config.yaml          yes          no (labels ['unit', 'trunk'])
+424f18d2 2026-11-18 recurring    1  torch_spyre_tests/inductor/test_span_overflow_loop_terms_config.yaml    yes          no (labels ['unit', 'trunk'])
+7a9a4c31 2026-11-19 recurring    1  torch_spyre_tests/inductor/test_span_overflow_gate_config.yaml          yes          no (labels ['unit', 'trunk'])
+ba5ff21b 2026-11-19 new          1  torch_spyre_tests/inductor/test_scaled_bmm_shapes_config.yaml           yes          yes
+ba5ff21b 2026-11-19 recurring    1  torch_spyre_tests/inductor/test_span_overflow_gate_config.yaml          yes          no (labels ['unit', 'trunk'])
+ef9133f8 2026-11-20 new         25  torch_spyre_tests/inductor/test_loop_index_advance_config.yaml          yes          no (labels ['unit', 'trunk'])
+ef9133f8 2026-11-20 recurring    1  torch_spyre_tests/inductor/test_span_overflow_gate_config.yaml          yes          no (labels ['unit', 'trunk'])
+7dd6ab31 2026-11-21 recurring    1  torch_spyre_tests/inductor/test_span_overflow_gate_config.yaml          yes          no (labels ['unit', 'trunk'])
+1beaa06f 2026-11-22 recurring    1  torch_spyre_tests/inductor/test_span_overflow_gate_config.yaml          yes          yes
+300378db 2026-11-28 infra        3  torch_spyre_tests/test_spyre_profiler_config.yaml                       no           no (labels ['trunk'])
+b079c9fd 2026-11-30 infra      285  torch_spyre_tests/inductor/test_indirect_access_gather_values_2_config.yamlyes          yes
+10d8413e 2026-12-02 infra       21  distributed_tests/test_allreduce.yaml                                   yes          yes
+d2e9ff05 2026-12-07 new          1  model_ops_tests/gpt-oss-20b.yaml                                        yes          yes
+30978144 2026-12-16 new          1  model_ops_tests/gemma-4-26B-A4B-it.yaml                                 yes          yes
+05c3fedf 2026-12-18 infra       33  distributed_tests/test_all_gather_single.yaml                           yes          yes
+05c3fedf 2026-12-18 infra       25  distributed_tests/test_gather_single.yaml                               yes          yes
+05c3fedf 2026-12-18 infra        3  distributed_tests/test_shared_host_pool.yaml                            yes          yes
+
+Summary (tests = (test, commit) pairs; events = (commit, config) groups)
+  real, first failure      tests   42 events  10 | outside nightly @sha: tests  31 events  4 | @HEAD: tests   5 events  2
+  real incl. recurring     tests   49 events  17 | outside nightly @sha: tests  37 events 10 | @HEAD: tests   5 events  2
+  xdist worker crash       tests    4 events   2 | outside nightly @sha: tests   4 events  2 | @HEAD: tests   4 events  2
+  infra (excluded)         tests  370 events   6 | outside nightly @sha: tests   3 events  1 | @HEAD: tests   3 events  1
+  all rows with prev=pass: 423
+
+## C1. JUnit pairs
+nightly-50951408824: testcases 36824  distinct (classname,name) 36221  classnames 1264  files 139  fingerprint 36221 1533850073963171851
+push-50894512640: testcases 34196  distinct (classname,name) 34196  classnames 1269  files 122  fingerprint 34196 1881888955510826741
+push-50894512706: testcases 2955  distinct (classname,name) 2292  classnames 1  files 24  fingerprint 2292 5714411579999812711
+v2 rows (test_case_runs JOIN test_cases) for run_id 29a21eae-565c-5f20-ae76-e97fa2396992 (push tests 50894512640, trunk): 34196 rows, 34196 pairs, 122 files, fingerprint 1881888955510826741  -> equal to its JUnit
+v2 rows for run_id 8fb771fc-c913-548c-9dcb-36fbec87eadb (push model-ops-tests 50894512706, trunk): 2955 rows, 2955 test_case_ids, 2292 pairs, 24 files, distinct-pair fingerprint 5714411579999812711 -> equal to its JUnit
+nightly 50951408824 and both push runs: sha c5e4ebea6f26abda99b397b541729368c5fcf742
+
+## C2. evidence/data/x14_name_diff.py nightly vs push(tests + model-ops) JUnit at the same sha
+nightly pairs 36221  push pairs 36488  both 36221  nightly-only 0  push-only 267
+RFC rules on nightly pairs vs push run: {'a:exact': 36221}
+nightly-only patterns:
+nightly-only by JUnit file (top 15):
+push-only patterns:
+  test name not in push run (class present)        202  e.g. tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE :: test_model_ops_db_torch_Tensor_contiguous__11466337_spyre_float32  [roberta-base-squad2.xml]
+  module not in push run                            65  e.g. tests.inductor.test_frontend_timing_workloads :: test_a_bad_shape_is_refused_by_the_builder  [bucket_inductor_spyre_pf_x1_14.xml]
+naming forms in nightly: {'classname has __oot_wrapper': 20770, 'classname ends SPYRE': 21630, 'name has [params]': 9366, 'no class (module-level test)': 6261, "name has '::' (in params)": 61}
+duplicate (classname,name) rows in nightly XML: 603
+
+## C3. prod test_cases ids per (classname, name), for the 36488 pairs of the two push runs (all history)
+model_ops  pairs  pairs_with_>1_id  ids   max_ids  example (non model-ops)
+no         34189  1249              35438 2        test_cmp_mixed_dtype_lt_fp16_int32_1d256_spyre: identity tags '' vs 'ops__inductor-pointwise'
+yes        2299   1957              4853  12       (one id per model__ tag)
+nightly XML: 321 model-ops pairs appear in 2+ model files (924 rows); identity tags model__/op__/dtype__ differ; no non-model-ops duplicates.
+
+## C4. prod test_cases classname suffix (torch-spyre)
+SPYRE        50855 ids  first 2026-09-22  last 2026-12-24
+PRIVATEUSE1  49283 ids  first 2026-09-16  last 2026-11-03
+other        33046 ids

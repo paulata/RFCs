@@ -1,0 +1,213 @@
+PRs with files: 1521 of 1521 listed (created 2026-09-01..2026-12-24, open on/after 2026-10-05)
+states: {'CLOSED': 281, 'MERGED': 1013, 'OPEN': 227}
+
+== merged PRs, count: total 1013.0
+  docs_only                       20.0   2.0%
+  speakable                      515.0  50.8%
+  speakable_with_new_defs        395.0  39.0%
+  speakable_new_product_defs     228.0  22.5%
+  unspeakable                    478.0  47.2%
+  empty                            0.0   0.0%
+  unspeakable reasons (a PR counts under every reason; 'sole' = the only reason):
+    file_added                 232.0  22.9%   sole     12.0   1.2%
+    test_config                210.0  20.7%   sole     74.0   7.3%
+    file_added:other           202.0  19.9%   sole      0.0   0.0%
+    file_added:test_py         120.0  11.8%   sole      0.0   0.0%
+    py_extensions              118.0  11.6%   sole     18.0   1.8%
+    ci                          89.0   8.8%   sole     40.0   3.9%
+    extensions_non_py           80.0   7.9%   sole      5.0   0.5%
+    cxx_beyond_bodies           59.0   5.8%   sole     33.0   3.3%
+    file_added:product_py       39.0   3.8%   sole      0.0   0.0%
+    other_non_py                38.0   3.8%   sole     10.0   1.0%
+    py_elsewhere                30.0   3.0%   sole      6.0   0.6%
+    build                       26.0   2.6%   sole      3.0   0.3%
+    runner                      21.0   2.1%   sole      8.0   0.8%
+    file_deleted                15.0   1.5%   sole      3.0   0.3%
+    file_renamed                 8.0   0.8%   sole      0.0   0.0%
+    cxx_outside_csrc             4.0   0.4%   sole      2.0   0.2%
+  of unspeakable: every non-docs file under extensions/ (plus added/deleted there): 90.0 8.9%
+  sensitivity: unspeakable only through py_extensions/py_elsewhere: 25.0 2.5%
+  sensitivity: unspeakable only through added test .py files: 4.0 0.4%
+
+== all PRs, count: total 1521.0
+  docs_only                       28.0   1.8%
+  speakable                      726.0  47.7%
+  speakable_with_new_defs        556.0  36.6%
+  speakable_new_product_defs     343.0  22.6%
+  unspeakable                    760.0  50.0%
+  empty                            7.0   0.5%
+  unspeakable reasons (a PR counts under every reason; 'sole' = the only reason):
+    file_added                 400.0  26.3%   sole     24.0   1.6%
+    file_added:other           348.0  22.9%   sole      0.0   0.0%
+    test_config                323.0  21.2%   sole    101.0   6.6%
+    file_added:test_py         205.0  13.5%   sole      0.0   0.0%
+    py_extensions              187.0  12.3%   sole     28.0   1.8%
+    ci                         153.0  10.1%   sole     65.0   4.3%
+    extensions_non_py          133.0   8.7%   sole      6.0   0.4%
+    cxx_beyond_bodies          106.0   7.0%   sole     50.0   3.3%
+    file_added:product_py       76.0   5.0%   sole      0.0   0.0%
+    other_non_py                75.0   4.9%   sole     14.0   0.9%
+    py_elsewhere                54.0   3.6%   sole      6.0   0.4%
+    build                       52.0   3.4%   sole     12.0   0.8%
+    file_deleted                43.0   2.8%   sole      3.0   0.2%
+    runner                      29.0   1.9%   sole     11.0   0.7%
+    file_renamed                26.0   1.7%   sole      2.0   0.1%
+    cxx_outside_csrc             5.0   0.3%   sole      2.0   0.1%
+  of unspeakable: every non-docs file under extensions/ (plus added/deleted there): 132.0 8.7%
+  sensitivity: unspeakable only through py_extensions/py_elsewhere: 35.0 2.3%
+  sensitivity: unspeakable only through added test .py files: 9.0 0.6%
+
+PRs with matched PR-trigger card time: 1300
+  pull_request card-h total: 123478.0 (100.0%)
+  pull_request card-h matched: 120119.7 (97.3%)
+  pull_request card-h unmatched: 3224.1 (2.6%)
+  pull_request card-h ambiguous: 134.2 (0.1%)
+
+== PRs that ran card CI, count: total 1300.0
+  docs_only                        4.0   0.3%
+  speakable                      625.0  48.1%
+  speakable_with_new_defs        494.0  38.0%
+  speakable_new_product_defs     300.0  23.1%
+  unspeakable                    669.0  51.5%
+  empty                            2.0   0.2%
+  unspeakable reasons (a PR counts under every reason; 'sole' = the only reason):
+    file_added                 360.0  27.7%   sole     22.0   1.7%
+    file_added:other           311.0  23.9%   sole      0.0   0.0%
+    test_config                289.0  22.2%   sole     92.0   7.1%
+    file_added:test_py         179.0  13.8%   sole      0.0   0.0%
+    py_extensions              178.0  13.7%   sole     26.0   2.0%
+    ci                         139.0  10.7%   sole     57.0   4.4%
+    extensions_non_py          126.0   9.7%   sole      5.0   0.4%
+    cxx_beyond_bodies           79.0   6.1%   sole     39.0   3.0%
+    file_added:product_py       73.0   5.6%   sole      0.0   0.0%
+    other_non_py                56.0   4.3%   sole      6.0   0.5%
+    py_elsewhere                49.0   3.8%   sole      6.0   0.5%
+    build                       45.0   3.5%   sole      7.0   0.5%
+    file_deleted                42.0   3.2%   sole      3.0   0.2%
+    runner                      27.0   2.1%   sole     10.0   0.8%
+    file_renamed                24.0   1.8%   sole      2.0   0.2%
+    cxx_outside_csrc             3.0   0.2%   sole      2.0   0.2%
+  of unspeakable: every non-docs file under extensions/ (plus added/deleted there): 124.0 9.5%
+  sensitivity: unspeakable only through py_extensions/py_elsewhere: 33.0 2.5%
+  sensitivity: unspeakable only through added test .py files: 8.0 0.6%
+
+== merged PRs that ran card CI, count: total 891.0
+  docs_only                        1.0   0.1%
+  speakable                      455.0  51.1%
+  speakable_with_new_defs        362.0  40.6%
+  speakable_new_product_defs     208.0  23.3%
+  unspeakable                    435.0  48.8%
+  empty                            0.0   0.0%
+  unspeakable reasons (a PR counts under every reason; 'sole' = the only reason):
+    file_added                 218.0  24.5%   sole     12.0   1.3%
+    test_config                197.0  22.1%   sole     69.0   7.7%
+    file_added:other           188.0  21.1%   sole      0.0   0.0%
+    file_added:test_py         113.0  12.7%   sole      0.0   0.0%
+    py_extensions              110.0  12.3%   sole     16.0   1.8%
+    ci                          83.0   9.3%   sole     37.0   4.2%
+    extensions_non_py           74.0   8.3%   sole      4.0   0.4%
+    cxx_beyond_bodies           47.0   5.3%   sole     25.0   2.8%
+    file_added:product_py       39.0   4.4%   sole      0.0   0.0%
+    other_non_py                30.0   3.4%   sole      4.0   0.4%
+    py_elsewhere                29.0   3.3%   sole      6.0   0.7%
+    build                       25.0   2.8%   sole      3.0   0.3%
+    runner                      20.0   2.2%   sole      8.0   0.9%
+    file_deleted                14.0   1.6%   sole      3.0   0.3%
+    file_renamed                 7.0   0.8%   sole      0.0   0.0%
+    cxx_outside_csrc             3.0   0.3%   sole      2.0   0.2%
+  of unspeakable: every non-docs file under extensions/ (plus added/deleted there): 82.0 9.2%
+  sensitivity: unspeakable only through py_extensions/py_elsewhere: 23.0 2.6%
+  sensitivity: unspeakable only through added test .py files: 4.0 0.4%
+
+== pull_request card-hours, all PRs: total 120119.7
+  docs_only                       84.9   0.1%
+  speakable                    54577.3  45.4%
+  speakable_with_new_defs      43949.4  36.6%
+  speakable_new_product_defs   28097.1  23.4%
+  unspeakable                  65367.1  54.4%
+  empty                           90.5   0.1%
+  unspeakable reasons (a PR counts under every reason; 'sole' = the only reason):
+    test_config              42223.3  35.2%   sole  13320.9  11.1%
+    file_added               36374.5  30.3%   sole   2305.2   1.9%
+    file_added:other         29215.6  24.3%   sole      0.0   0.0%
+    file_added:test_py       23431.9  19.5%   sole      0.0   0.0%
+    file_added:product_py    12442.6  10.4%   sole      0.0   0.0%
+    cxx_beyond_bodies        12122.9  10.1%   sole   4492.9   3.7%
+    py_extensions             9302.4   7.7%   sole    717.7   0.6%
+    py_elsewhere              6980.4   5.8%   sole    750.9   0.6%
+    extensions_non_py         6549.8   5.5%   sole     59.2   0.0%
+    ci                        6543.2   5.4%   sole   1854.7   1.5%
+    other_non_py              5746.5   4.8%   sole    128.6   0.1%
+    file_deleted              4481.4   3.7%   sole    135.4   0.1%
+    file_renamed              4471.4   3.7%   sole    345.9   0.3%
+    build                     3333.7   2.8%   sole    856.1   0.7%
+    runner                    2571.1   2.1%   sole    653.2   0.5%
+    cxx_outside_csrc           439.9   0.4%   sole    191.5   0.2%
+  of unspeakable: every non-docs file under extensions/ (plus added/deleted there): 6503.4 5.4%
+  sensitivity: unspeakable only through py_extensions/py_elsewhere: 1488.9 1.2%
+  sensitivity: unspeakable only through added test .py files: 493.7 0.4%
+
+== pull_request card-hours, merged PRs: total 82676.5
+  docs_only                       52.9   0.1%
+  speakable                    37220.7  45.0%
+  speakable_with_new_defs      33107.4  40.0%
+  speakable_new_product_defs   20898.8  25.3%
+  unspeakable                  45402.8  54.9%
+  empty                            0.0   0.0%
+  unspeakable reasons (a PR counts under every reason; 'sole' = the only reason):
+    test_config              29191.0  35.3%   sole   9731.8  11.8%
+    file_added               25029.9  30.3%   sole   1934.1   2.3%
+    file_added:other         20017.5  24.2%   sole      0.0   0.0%
+    file_added:test_py       14589.7  17.6%   sole      0.0   0.0%
+    file_added:product_py     7165.3   8.7%   sole      0.0   0.0%
+    cxx_beyond_bodies         7132.6   8.6%   sole   2622.1   3.2%
+    py_extensions             6602.8   8.0%   sole    330.2   0.4%
+    extensions_non_py         5064.4   6.1%   sole     45.0   0.1%
+    other_non_py              4277.7   5.2%   sole     71.7   0.1%
+    ci                        4019.4   4.9%   sole   1034.8   1.3%
+    py_elsewhere              4010.0   4.9%   sole    750.9   0.9%
+    build                     2480.2   3.0%   sole    769.2   0.9%
+    runner                    1993.3   2.4%   sole    576.0   0.7%
+    file_renamed              1250.7   1.5%   sole      0.0   0.0%
+    file_deleted              1085.7   1.3%   sole    135.4   0.2%
+    cxx_outside_csrc           439.9   0.5%   sole    191.5   0.2%
+  of unspeakable: every non-docs file under extensions/ (plus added/deleted there): 4750.7 5.7%
+  sensitivity: unspeakable only through py_extensions/py_elsewhere: 1101.4 1.3%
+  sensitivity: unspeakable only through added test .py files: 333.3 0.4%
+
+docs-only PRs (this definition) with PR card time: 4, 84.9 card-h
+
+other_non_py + extensions_non_py file kinds: [('yaml', 975), ('json', 799), ('sql', 465), ('pyi', 34), ('tsv', 28), ('mlir', 17), ('bin', 17), ('jsonl', 14), ('CODEOWNERS', 10), ('gitignore', 7), ('txt', 4), ('pin', 3), ('xml', 2), ('skills', 2), ('sdsc', 1)]
+py_elsewhere dirs: [('tools', 66), ('benchmarks', 55), ('.claude', 2), ('index_copy.py', 1), ('index_copy_test.py', 1), ('4443_test.py', 1)]
+speakable PRs: 726; touching csrc: 57; tests-only: 99
+
+examples (number state category reasons newdefs[:3] files[:4]):
+  #7483 OPEN speakable [] ['test_sdsc_bundle_dir_prefix_registered_under_truncated_activity_name'] ['tests/test_prepare_kernel.py', 'torch_spyre/csrc/prepare_kernel.cpp'] :: fix(BundleDirPrefixRegistry): Register the Prefix under the Truncated 
+  #7487 OPEN speakable [] [] ['tests/dynamic_shapes/batch_dim_module_level_common.py', 'tests/dynamic_shapes/test_compile_reduction.py'] :: Fix tests pointing to closed issue 6487
+  #7494 OPEN speakable [] ['TestForEachTileTripStartsMidStickE2E', '_check_row_reduction', '_rows'] ['docs/source/compiler/working_set_reduction.md', 'tests/dynamic_shapes/test_compile_reduction.py', 'tests/inductor/test_for_each_tile_e2e.py', 'tests/inductor/test_pass_utils.py'] :: fix(propagate_layouts): relocate for_each_tile accesses whose trips st
+  #7497 OPEN speakable [] ['_check_slice_narrowing_the_stick', 'test_copy_of_a_slice_narrowing_the_stick', 'test_view_of_a_slice_narrowing_the_stick'] ['tests/inductor/test_padding.py', 'torch_spyre/_inductor/padding.py'] :: Padding inference: treat a sliced input's tail as source data, NaN inc
+  #7493 OPEN unspeakable ['extensions_non_py', 'file_added', 'file_added:other', 'py_extensions'] [] ['extensions/clickhouse-ingest/docs/sandbox.md', 'extensions/clickhouse-ingest/schema/10-functional-tests.sql', 'extensions/clickhouse-ingest/schema/README.md', 'extensions/clickhouse-ingest/schema/migrations/033_backfill_test_executed_monthly.sql'] :: feat(clickhouse-ingest): monthly distinct-tests aggregate for test_cas
+  #7495 OPEN unspeakable ['file_added', 'file_added:other', 'file_added:test_py', 'test_config'] ['TestGemma4AttentionTileSelectors', 'TestGemma4ForEachTileFrontendRules', 'TestGemma4ForEachTileModules'] ['tests/configs/torch_spyre_tests/inductor/test_for_each_tile_gemma4_attn_proj_config.yaml', 'tests/configs/torch_spyre_tests/inductor/test_for_each_tile_gemma4_dense_config.yaml', 'tests/configs/torch_spyre_tests/inductor/test_for_each_tile_gemma4_experts_config.yaml', 'tests/configs/torch_spyre_tests/inductor/test_for_each_tile_gemma4_modules_config.yaml'] :: test(for_each_tile): Add for-each-tile Gemma 4 FVT suite
+  #7498 OPEN unspeakable ['file_added', 'file_added:other', 'file_added:test_py', 'py_elsewhere', 'test_config'] ['Edits', 'Failures', 'JenkinsFormats'] ['tests/configs/torch_spyre_tests/test_exclude_crashed_variants_config.yaml', 'tests/test_exclude_crashed_variants.py', 'tools/exclude_crashed_variants/README.md', 'tools/exclude_crashed_variants/crash_configs.py'] :: feat(tools): exclude crashed or failing test variants from CI logs
+  #7500 OPEN unspeakable ['py_extensions'] [] ['extensions/clickhouse-ingest/spyre_clickhouse_ingest/bundle.py', 'extensions/clickhouse-ingest/spyre_clickhouse_ingest/results.py', 'extensions/clickhouse-ingest/spyre_clickhouse_ingest/writer.py', 'extensions/clickhouse-ingest/tests/test_bench_purpose.py'] :: feat(bench): pass the plan's purpose to the engine-driven ingest
+  #6413 MERGED docs_only [] [] ['docs/requirements.txt'] :: build(deps): Update myst-parser requirement from >=5.1.0 to >=5.2.0
+  #6885 OPEN docs_only [] [] ['docs/README.md'] :: [experiment] docs-only: target PR for the /spyre-test docs-only path
+  #6892 MERGED docs_only [] [] ['docs/source/user_guide/dynamic_shapes.md', 'docs/source/user_guide/examples/dynamic_shapes.py', 'docs/source/user_guide/examples/index.md', 'docs/source/user_guide/index.rst'] :: docs: add a Dynamic Shapes page for compiling over a declared dimensio
+  #7112 OPEN docs_only [] [] ['CODE_OF_CONDUCT.md', 'GOVERNANCE.md', 'README.md'] :: 📝 Docs/pytorch ecosystem requirements
+
+largest merged PR by card-h per sole reason / category:
+  speakable: #5701 982.9 card-h [] ['docs/source/compiler/indirect_access_work_division.md:m', 'tests/inductor/indirect_access_common.py:m', 'tests/inductor/test_indirect_access_gather.py:m', 'torch_spyre/_inductor/codegen/superdsc.py:m', 'torch_spyre/_inductor/pass_utils.py:m'] :: fix(inductor): index_select no longer faults on an index wit
+  speakable_new_product_defs: #5689 823.0 card-h [] ['tests/inductor/indirect_access/test_scatter_ops.py:m', 'tests/inductor/test_indirect_access_scatter.py:m', 'tests/inductor/test_padding.py:m', 'tests/tensor/test_coordinates.py:m', 'torch_spyre/_inductor/insert_restickify.py:m'] :: fix(inductor): fix dim=1 scatter compile crashes in alignmen
+  file_added: #5644 726.0 card-h ['file_added', 'file_added:product_py'] ['docs/source/compiler/scratchpad_planning.md:m', 'tests/inductor/test_lx_read_contracts.py:m', 'tests/inductor/test_solver_relayout_candidates.py:m', 'tests/inductor/test_work_division_hint.py:m', 'torch_spyre/_inductor/materialize_hinted_views.py:a'] :: Plan compact hinted readers and direct LX cache snapshot rea
+  test_config: #5804 720.7 card-h ['test_config'] ['tests/configs/torch_spyre_tests/inductor/test_inductor_ops_misc_shape_a_config.yaml:m', 'tests/inductor/test_inductor_dtype_conversion.py:m', 'tests/inductor/test_inductor_ops.py:m', 'tests/tensor/test_coordinates.py:m', 'tests/test_spyre.py:m'] :: Inductor: Unaligned-stick view reads via sparse layout
+  build: #5712 689.3 card-h ['build'] ['pyproject.toml:m', 'requirements/dev.txt:m', 'uv.lock:m'] :: fix(deps): declare ortools' runtime deps on s390x/ppc64le, c
+  py_elsewhere: #5627 604.9 card-h ['py_elsewhere'] ['docs/source/compiler/scratchpad_planning.md:m', 'tests/inductor/test_solver_relayout_decision.py:m', 'tests/inductor/test_solver_relayout_e2e.py:m', 'tests/inductor/test_work_division.py:m', 'tests/inductor/test_work_division_hint.py:m'] :: Keep supported cache-transpose gathers in LX
+  cxx_beyond_bodies: #5511 548.6 card-h ['cxx_beyond_bodies'] ['docs/source/compiler/sa_co_optimization.md:m', 'tests/inductor/reference_perm_layout.py:m', 'tests/inductor/test_cost_model_decode.py:m', 'tests/inductor/test_perm_layout_solver.py:m', 'tests/inductor/test_restickify_cost_model.py:m'] :: Let the SA co-optimizer decide LX relayouts
+  runner: #5862 304.3 card-h ['runner'] ['tests/inductor/indirect_access_common.py:m', 'tests/inductor/test_building_blocks.py:m', 'tests/inductor/test_coarse_tiling.py:m', 'tests/inductor/test_core_mapping.py:m', 'tests/inductor/test_cost_model_decode.py:m'] :: Switch stl constructors in new tests
+  ci: #6639 133.3 card-h ['ci'] ['.github/scripts/parse_model_ops_logs.py:m', 'tests/test_model_ops_v1_parity.py:m'] :: Fix: Update the parsing logic for the not implemented ops
+  cxx_outside_csrc: #5582 121.2 card-h ['cxx_outside_csrc'] ['tests/profiler/native_trace_fixture.cpp:m', 'tests/profiler/test_trace_export.py:m', 'torch_spyre/csrc/profiler/AiuptiActivityHandlers.cpp:m'] ::  add events for submit dma/compute/fill/barrier and p2p rdma
+  file_deleted: #7244 70.2 card-h ['file_deleted'] ['docs/source/compiler/hbm_pool_planning.md:m', 'tests/inductor/legacy_pool_live_ranges.py:r', 'tests/inductor/test_scheduled_queries.py:m', 'tests/inductor/test_scheduled_queries_parity.py:m', 'torch_spyre/_inductor/scheduled_queries.py:m'] :: test(hbm_pool): the parity test checks invariants only; the 
+  docs_only: #5722 52.9 card-h [] ['.claude/skills/check-docs/SKILL.md:m'] :: docs(check-docs): capture review lessons to prevent repeat m
+  other_non_py: #5148 38.9 card-h ['other_non_py'] ['tests/tensor/test_model_utils.py:m', 'torch_spyre/_C.pyi:m', 'torch_spyre/csrc/module.cpp:m', 'torch_spyre/model_utils.py:m'] :: perf(model_utils): upload model weights from several threads
+  py_extensions: #5770 36.8 card-h ['py_extensions'] ['extensions/clickhouse-ingest/spyre_clickhouse_ingest/results.py:m', 'extensions/clickhouse-ingest/spyre_clickhouse_ingest/writer.py:m', 'extensions/clickhouse-ingest/tests/test_test_result_writer.py:m'] :: fix(clickhouse-ingest): fall back to the leg arch for capabi
+  extensions_non_py: #7468 14.6 card-h ['extensions_non_py'] ['extensions/spyre-bench/docs/proposals/portable-results-schema.md:m', 'extensions/spyre-bench/docs/proposals/portable-results-schema/examples/well-known-names.json:m', 'extensions/spyre-bench/spyre_bench/core/registries/dimension-registry.json:m'] :: docs(spyre-bench): document tp facet to tensor_parallel prop

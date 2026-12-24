@@ -1,0 +1,267 @@
+tests.inductor.test_frontend_timing_workloads	test_a_bad_shape_is_refused_by_the_builder	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_an_unknown_family_is_refused	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_builds[control_flow]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_builds[dup_constants]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_builds[elementwise_chain]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_builds[fanout]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_builds[flash]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_builds[granite_embedding]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_builds[granite_layer]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_builds[granite_lm_head]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_builds[mlp]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_builds[transformer_block]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_compiles_frontend_only[elementwise_chain]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_compiles_frontend_only[fanout]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_compiles_frontend_only[mlp]	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.inductor.test_frontend_timing_workloads	test_every_registered_family_has_a_smallest_shape	bucket_inductor_spyre_pf_x1_14.xml	module not in push run
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__11466337_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__18249468_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__32791150_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__38691309_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__44162345_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__53119970_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__59503867_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__68974459_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__74911214_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__88588661_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_contiguous__92038600_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_expand__10806042_spyre_bool	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_expand__26626324_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_expand__26833670_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_expand__33537762_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_expand__35004798_spyre_bool	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_expand__40448288_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_expand__47560471_spyre_bool	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_expand__75781951_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_expand__97908040_spyre_bool	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_view__06999658_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_view__12647052_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_view__22740495_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_view__33764581_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_view__45965855_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_view__70966285_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_view__98869787_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_Tensor_view__99768449_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__02723322_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__04447887_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__04956294_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__20749947_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__22495702_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__22640993_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__23074445_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__23979177_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__44718179_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__44862097_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__45687761_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__49200173_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__49643018_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__53366884_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__62597000_spyre_int32	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__63678598_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__64304919_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__69559979_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__71957859_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__78445935_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__81112186_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__82526857_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__83322348_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__85091424_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__85258441_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__86082474_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__87184886_spyre_int32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__90141814_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__90999050_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__92976014_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_add__99674743_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_arange__69930414_spyre_float16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_arange__92784434_spyre_float16	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_bitwise_and__27205952_spyre_bool	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_bitwise_and__52654321_spyre_bool	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_bitwise_and__59249186_spyre_bool	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_bitwise_and__61698240_spyre_bool	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_cat__02167969_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_cat__02309148_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_cat__27023870_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_cat__35795779_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_cat__57607874_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_cat__76137366_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_cat__90810528_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_cat__95466573_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_cumsum__16091053_spyre_int32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_cumsum__47934750_spyre_int32	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_gather__54500178_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_gather__62377678_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_ge__56951834_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_ge__63091253_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__04286205_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__09992732_spyre_bool	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__13005504_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__19220586_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__19950519_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__24714540_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__40857454_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__44772400_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__44867797_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__48404372_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__51564700_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__54443960_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__62760660_spyre_int64	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__64354815_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__65152506_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__72203099_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__80275012_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__81001096_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__92990850_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__93907741_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_getitem__97512945_spyre_bool	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_int__19394530_spyre_bool	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_int__99646158_spyre_bool	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_le__18487494_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_le__20423847_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_long__23712857_spyre_int32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_long__46034017_spyre_int32	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_matmul__48095997_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_matmul__51703500_spyre_float32	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_mul__94284377_spyre_int32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_mul__96001700_spyre_int32	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_ne__11439599_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_ne__67361333_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_neg__27732180_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_neg__37454021_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_neg__39068719_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_neg__51785641_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_new_ones__26328954_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_new_ones__72411162_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_dropout__16571520_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_dropout__57383492_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_dropout__63423500_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_dropout__92812542_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__03244944_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__07813189_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__22348861_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__41915386_spyre_int64	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__48532915_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__58024306_spyre_int64	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__61437959_spyre_int64	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__65217599_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__71904917_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__93589594_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__94578380_spyre_int64	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__96640126_spyre_int64	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__99107061_spyre_int64	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_embedding__99128057_spyre_int64	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_gelu__06569264_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_gelu__28322621_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_gelu__51865548_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_gelu__63634543_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_gelu__63715971_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_gelu__65382783_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_layer_norm__48980993_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_layer_norm__53492985_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_layer_norm__73090991_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_layer_norm__85795812_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__05125374_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__06727801_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__16547011_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__21954901_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__22696464_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__23357073_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__24778652_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__30426415_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__30575578_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__32441369_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__36812579_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__37766042_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__38802108_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__41358234_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__42783896_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__52356516_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__53623078_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__54203279_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__57101335_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__62099248_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__67192097_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__68754585_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__82583496_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__83393499_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__90438440_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_linear__97086723_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_scaled_dot_product_attention__02332859_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_scaled_dot_product_attention__04299627_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_scaled_dot_product_attention__43257089_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_scaled_dot_product_attention__52135483_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_scaled_dot_product_attention__58234477_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_nn_functional_scaled_dot_product_attention__64539389_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_reshape__68870028_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_reshape__79827457_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_reshape__89489479_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_reshape__94759010_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_split__02234115_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_squeeze__65426282_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_squeeze__85343251_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_tanh__72072430_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_tensor__14265373_spyre_float16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_to__04493882_spyre_bool	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_to__36594703_spyre_bool	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_to__59387319_spyre_bool	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_to__80779905_spyre_bool	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_transpose__15929924_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_transpose__34525331_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_transpose__34538404_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_transpose__34932884_spyre_float32	bert-base-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_transpose__40190054_spyre_float32	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_transpose__45195851_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_transpose__51806271_spyre_float32	bert-large-uncased.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_transpose__97134586_spyre_bfloat16	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_truediv__96371810_spyre_bfloat16	granite-3.3-8b-instruct-with-device-layout.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_type_as__10250184_spyre_int64	roberta-base-squad2.xml	test name not in push run (class present)
+tests.models.test_model_ops_v2.TestSpyreModelOpsSPYRE	test_model_ops_db_torch_type_as__42898598_spyre_int64	granite-embedding-278m-multilingual.xml	test name not in push run (class present)
+tests.profiler.test_spyre_profiler__oot_wrapper	test_chrome_trace_is_valid_json	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_compiled_kernel_event_keys_match_captured_debug_handles[1]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_compiled_kernel_event_keys_match_captured_debug_handles[2]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_duplicate_kernel_start_timestamps	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_find_device_overlaps	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_find_device_overlaps_invalid_events	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_find_duplicate_kernel_start_timestamps	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_find_duplicate_kernel_start_timestamps_invalid_events	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_kernel_time_overlap	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_kineto_memcpy_and_memset_events_captured	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_non_collective_activities_have_no_coll_args	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_package_importable	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_on_trace	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pair_errors[events0-no correlated device event]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pair_errors[events1-no correlated device event]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pair_errors[events2-expected gpu_memcpy, found kernel]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pair_errors[events3-expected memcpy direction HtoD]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pair_errors[events4-device event starts before runtime launch]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pair_errors[events5-missing correlation ID]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pair_errors[events6-duplicate runtime correlation ID 80]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pair_errors[events7-invalid runtime timestamp]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pair_errors[events8-invalid device timestamp]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pair_errors[events9-found 2 correlated device events]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_device_correlation_pairs	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_runtime_events_emitted_on_multiple_thread_rows	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_sdsc_bundle_dir_prefix_in_kernel_event_args_with_cache	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_sdsc_bundle_dir_prefix_in_kernel_event_args_without_cache	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_synchronize_callable	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper	test_trace_analyzer_device_overlap	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper.TestMemoryProfilerTimelineSPYRE	test_memory_timeline_no_id_cpu_spyre	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper.TestMemoryProfilerTimelineSPYRE	test_memory_timeline_no_id_spyre_spyre	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper.TestOverExtendedKernelDurationsSPYRE	test_activity_duration_limit_spyre	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper.TestOverExtendedKernelDurationsSPYRE	test_find_over_extended_activities_invalid_events_spyre	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper.TestOverExtendedKernelDurationsSPYRE	test_find_over_extended_activities_spyre	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper.TestSpyreProfilerSPYRE	test_basic_profile_spyre	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper.TestSpyreProfilerSPYRE	test_event_list_spyre	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper.TestSpyreProfilerSPYRE	test_kernel_timestamp_after_cpu_dispatch_spyre	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper.TestSpyreProfilerSPYRE	test_no_zero_timestamp_or_duration_spyre	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_spyre_profiler__oot_wrapper.TestSpyreProfilerSPYRE	test_profiler_timestamp_consistency_spyre	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_trace_export	test_capture_state_does_not_leak[reused]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_trace_export	test_capture_state_does_not_leak[scheduled-reused]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_trace_export	test_coll_event_metadata	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_trace_export	test_device_flows_require_both_endpoints	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_trace_export	test_runtime_data_metadata	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_trace_export	test_standard_export_contains_both_flow_stages[repeat.json]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_trace_export	test_standard_export_contains_both_flow_stages[scheduled-2.json]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_trace_export	test_standard_export_contains_both_flow_stages[scheduled-4.json]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_trace_export	test_standard_export_contains_both_flow_stages[trace.json.gz]	test_spyre_profiler_config.xml	module not in push run
+tests.profiler.test_trace_export	test_standard_export_contains_both_flow_stages[trace.json]	test_spyre_profiler_config.xml	module not in push run

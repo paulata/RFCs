@@ -1,0 +1,165 @@
+157320581643	run-tests / Inductor / For Each Tile, Indirect Access Scatter Paged Attn, Linear Attention +2 more (5) (pod-level retry)	failure	2026-12-22T03:07:50Z	2026-12-22T03:16:15Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320581981	run-tests / Derive artifact identity	success	2026-12-22T02:10:34Z	2026-12-22T02:11:35Z	x86_64,spyre_pf_x0,linux,image_spyre_backend
+157320582733	run-tests / Build torch-spyre wheel (once)	success	2026-12-22T02:10:36Z	2026-12-22T02:20:01Z	x86_64,spyre_pf_x0,linux,image_spyre_backend
+157320583212	run-tests / Collect suites for pod-level retry (early)	success	2026-12-22T02:20:09Z	2026-12-22T02:29:50Z	ubuntu-latest
+157320583287	run-tests / Test Multi-Spyre Broadcast	success	2026-12-22T02:20:14Z	2026-12-22T02:22:45Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320583666	run-tests / Inductor / Coarse Tiling, For Each Tile Lowering, Lx Planning Suite +1 more (4)	success	2026-12-22T02:21:18Z	2026-12-22T02:31:58Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320583709	run-tests / Test Multi-Spyre Gather	success	2026-12-22T02:20:18Z	2026-12-22T02:21:27Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320583788	run-tests / Perf benchmark	skipped	2026-12-22T03:07:43Z	2026-12-22T02:20:01Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320583848	run-tests / Inductor / Test Building Blocks	success	2026-12-22T02:20:52Z	2026-12-22T02:27:45Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320583856	run-tests / Test Multi-Spyre Reduce Scatter	success	2026-12-22T02:20:14Z	2026-12-22T02:22:18Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320583893	run-tests / Inductor / Constant Tensor Cache, Cost Model Pass, Expect Fail Reason +13 more (16)	success	2026-12-22T02:20:53Z	2026-12-22T02:26:55Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320583897	run-tests / Inductor / Coarse Tile Split, Cost Expr Dump, Eval Model +13 more (16)	success	2026-12-22T02:21:09Z	2026-12-22T02:26:28Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320583914	run-tests / Test Multi-Spyre Allgather Single	success	2026-12-22T02:20:29Z	2026-12-22T02:21:53Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320583920	run-tests / Inductor / Bundle Loop Form, Contiguity Patch, Cost Model Decode +13 more (16)	success	2026-12-22T02:20:50Z	2026-12-22T02:26:22Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320583958	run-tests / Inductor / Arange Tensor Cache, Cache, Codegen +13 more (16)	success	2026-12-22T02:21:17Z	2026-12-22T02:28:35Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320584020	run-tests / Inductor / Collective Kernels, Scaled Bmm Semantics, Torch Phases (3)	success	2026-12-22T02:21:14Z	2026-12-22T02:30:18Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320584066	run-tests / Test Multi-Spyre Allgather	success	2026-12-22T02:20:41Z	2026-12-22T02:22:03Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320584084	run-tests / Test Multi-Spyre Scatter	success	2026-12-22T02:20:35Z	2026-12-22T02:24:22Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320584323	run-tests / Test Multi-Spyre All To All	success	2026-12-22T02:20:13Z	2026-12-22T02:21:36Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320584465	run-tests / Test Multi-Spyre Reduce	success	2026-12-22T02:20:20Z	2026-12-22T02:24:25Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320584502	run-tests / Test Multi-Spyre Allreduce	success	2026-12-22T02:20:21Z	2026-12-22T02:30:59Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320585069	run-tests / Inductor / Test Dynamic Shapes Compile Matmul	success	2026-12-22T02:21:09Z	2026-12-22T02:24:38Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320585163	run-tests / Test Multi-Spyre Allgather Compiled	success	2026-12-22T02:20:30Z	2026-12-22T02:22:21Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320585207	run-tests / Test Multi-Spyre AllToAll Compiled	success	2026-12-22T02:20:24Z	2026-12-22T02:21:59Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320585209	run-tests / Test Multi-Spyre KV Offload	success	2026-12-22T02:20:35Z	2026-12-22T02:22:10Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320585313	run-tests / Inductor / Compact, Hint Flags, Indirect Access Scatter Values +7 more (10)	success	2026-12-22T02:21:04Z	2026-12-22T02:34:06Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320585334	run-tests / Inductor / Test Dynamic Shapes Compile Gather Scatter	success	2026-12-22T02:20:51Z	2026-12-22T02:23:11Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320585352	run-tests / Inductor / Cost Model Loop Operands, Fp8 Prequantized Load, Fp8 Quantize Dequantize +2 more (5)	success	2026-12-22T02:20:52Z	2026-12-22T02:30:36Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320585361	run-tests / Test Multi-Spyre Allreduce Coalesced Eager	success	2026-12-22T02:20:25Z	2026-12-22T02:22:24Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320585374	run-tests / Test Multi-Spyre Gather Single	success	2026-12-22T02:20:34Z	2026-12-22T02:21:54Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320585530	run-tests / Test Multi-Spyre Profiler Coll Metadata	success	2026-12-22T02:20:35Z	2026-12-22T02:21:45Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320585629	run-tests / Inductor / Cross Kernel Reserved Dims, Dedup Constants, Dynamic Reservation Compile +13 more (16)	success	2026-12-22T02:20:50Z	2026-12-22T02:31:10Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320585792	run-tests / Test Multi-Spyre SharedHostPool	success	2026-12-22T02:20:40Z	2026-12-22T02:21:46Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320585806	run-tests / Inductor / Dtype Scalars, Element Arrangement (2)	success	2026-12-22T02:20:52Z	2026-12-22T02:30:09Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320585813	run-tests / Test Multi-Spyre Broadcast Compiled	success	2026-12-22T02:20:31Z	2026-12-22T02:21:50Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320585883	run-tests / Inductor / Test Device Agnostic Cache	success	2026-12-22T02:21:03Z	2026-12-22T02:22:22Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320585935	run-tests / Inductor / Test Data Transfer	success	2026-12-22T02:21:18Z	2026-12-22T02:23:02Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320586016	run-tests / Inductor / Test Dynamic Shapes Module Level Eager	success	2026-12-22T02:20:49Z	2026-12-22T02:37:21Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320586055	run-tests / Test Multi-Spyre Allreduce Compiled	success	2026-12-22T02:20:40Z	2026-12-22T02:22:38Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320586361	run-tests / Test Multi-Spyre Allreduce Coalesced	success	2026-12-22T02:20:19Z	2026-12-22T02:21:29Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320586983	run-tests / Inductor / Test Dynamic Shapes Reduction	success	2026-12-22T02:21:06Z	2026-12-22T02:23:54Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320587017	run-tests / Inductor / Test Explicit Conversion	success	2026-12-22T02:20:53Z	2026-12-22T02:24:56Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320587041	run-tests / Inductor / Test Dynamic Shapes Module Level Compile	success	2026-12-22T02:21:18Z	2026-12-22T02:39:41Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320587477	run-tests / Test Multi-Spyre Allgather Coalesced	success	2026-12-22T02:20:25Z	2026-12-22T02:21:42Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320587589	run-tests / Inductor / Test Fft	success	2026-12-22T02:20:58Z	2026-12-22T02:24:34Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320587703	run-tests / Inductor / Fallback Kernel, Fp8 Gemma4 Modules, Fp8 Paged Attention Semantics (3)	success	2026-12-22T02:20:53Z	2026-12-22T02:28:44Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320587786	run-tests / Inductor / For Each Tile E2e, Fp8 Paged Attention (2)	success	2026-12-22T02:20:58Z	2026-12-22T02:28:34Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320587814	run-tests / Test Multi-Spyre ReduceScatter Compiled	success	2026-12-22T02:20:29Z	2026-12-22T02:22:32Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320587840	run-tests / Inductor / Test Implicit Promotion	success	2026-12-22T02:20:51Z	2026-12-22T02:23:24Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320588140	run-tests / Inductor / Test Indirect Access Fp32 Index	success	2026-12-22T02:21:19Z	2026-12-22T02:25:39Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320588262	run-tests / Inductor / Test Indirect Access Gather	success	2026-12-22T02:20:50Z	2026-12-22T02:30:10Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320588274	run-tests / Inductor / Fp8 Paged Attention Shapes, Stick Relocation (2)	success	2026-12-22T02:21:15Z	2026-12-22T02:29:29Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320588453	run-tests / Inductor / Indirect Access Gather Values 2, Log Passes, Loop Queries Parity +1 more (4)	success	2026-12-22T02:20:59Z	2026-12-22T02:32:33Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320588693	run-tests / Inductor / Fp8 Scaled Mm, Scratchpad Use, Solver Relayout (3)	success	2026-12-22T02:20:52Z	2026-12-22T02:29:15Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320589202	run-tests / Inductor / Test Inductor Ops Arg Reduce Argmin	success	2026-12-22T02:20:46Z	2026-12-22T02:27:45Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320589349	run-tests / Inductor / Indirect Access Gather Values 3, Kernel Level Symbol, Loop Scheduler Review (3)	success	2026-12-22T02:21:14Z	2026-12-22T02:31:04Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320589375	run-tests / Inductor / Indirect Access Gather Values 1, Solver Auto Coarse Tiling (2)	success	2026-12-22T02:21:09Z	2026-12-22T02:31:23Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320589651	run-tests / Inductor / Test Inductor Ops Lx Matmul	success	2026-12-22T02:21:19Z	2026-12-22T02:34:34Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320590025	run-tests / Inductor / Indirect Access Scatter, Sa Cooptimizer (2)	success	2026-12-22T02:20:51Z	2026-12-22T02:33:55Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320590210	run-tests / Inductor / Test Inductor Ops Arg Reduce Long	success	2026-12-22T02:20:49Z	2026-12-22T02:27:55Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320590351	run-tests / Inductor / Test Inductor Ops Lx Misc Compute A	success	2026-12-22T02:21:22Z	2026-12-22T02:29:23Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320590512	run-tests / Inductor / Test Inductor Ops Lx Misc Compute C	success	2026-12-22T02:20:45Z	2026-12-22T02:27:11Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320590540	run-tests / Inductor / Test Inductor Ops Lx Misc Compute B	success	2026-12-22T02:21:22Z	2026-12-22T02:36:05Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320591024	run-tests / Inductor / Test Inductor Ops Lx Misc Shape B	success	2026-12-22T02:21:17Z	2026-12-22T02:31:46Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320591045	run-tests / Inductor / Test Inductor Ops Lx Misc Shape D	success	2026-12-22T02:20:51Z	2026-12-22T02:26:00Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320591338	run-tests / Inductor / Test Inductor Ops Lx Misc Shape C	success	2026-12-22T02:21:14Z	2026-12-22T02:36:30Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320591361	run-tests / Inductor / Test Inductor Ops Lx Pointwise A	success	2026-12-22T02:21:20Z	2026-12-22T02:32:10Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320591861	run-tests / Inductor / Test Inductor Ops Lx Misc Shape A	success	2026-12-22T02:20:52Z	2026-12-22T02:27:26Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320591882	run-tests / Inductor / Test Inductor Ops Lx Reduction Multidim0	success	2026-12-22T02:20:52Z	2026-12-22T02:28:31Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320592018	run-tests / Inductor / Test Inductor Ops Lx Misc Shape Slice	success	2026-12-22T02:21:03Z	2026-12-22T02:30:04Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320592162	run-tests / Inductor / Test Inductor Ops Lx Reduction Index A	success	2026-12-22T02:20:53Z	2026-12-22T02:33:13Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320592376	run-tests / Inductor / Test Inductor Ops Lx Pointwise B	success	2026-12-22T02:20:41Z	2026-12-22T02:34:17Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320592475	run-tests / Inductor / Test Inductor Ops Lx Reduction Index C	success	2026-12-22T02:21:19Z	2026-12-22T02:27:24Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320593006	run-tests / Inductor / Test Inductor Ops Lx Reduction Index B	success	2026-12-22T02:20:45Z	2026-12-22T02:29:10Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320593084	run-tests / Inductor / Test Inductor Ops Lx Reduction Multidim1	success	2026-12-22T02:21:18Z	2026-12-22T02:29:50Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320593118	run-tests / Inductor / Test Inductor Ops Lx Reduction Scalar	success	2026-12-22T02:21:21Z	2026-12-22T02:35:39Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320593235	run-tests / Inductor / Test Inductor Ops Misc Compute C	success	2026-12-22T02:21:20Z	2026-12-22T02:28:56Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320593385	run-tests / Inductor / Test Inductor Ops Misc Compute A	success	2026-12-22T02:21:19Z	2026-12-22T02:32:00Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320593395	run-tests / Inductor / Test Inductor Ops Misc Shape A	success	2026-12-22T02:21:21Z	2026-12-22T02:30:18Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320593450	run-tests / Inductor / Test Inductor Ops Matmul	success	2026-12-22T02:20:58Z	2026-12-22T02:30:48Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320593594	run-tests / Inductor / Test Inductor Ops Lx Reduction Singledim0	success	2026-12-22T02:21:20Z	2026-12-22T02:31:38Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320593616	run-tests / Inductor / Test Inductor Ops Misc Shape B	success	2026-12-22T02:21:18Z	2026-12-22T02:35:07Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320593748	run-tests / Inductor / Test Inductor Ops Lx Reduction Singledim1	success	2026-12-22T02:21:20Z	2026-12-22T02:28:57Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320594271	run-tests / Inductor / Test Inductor Ops Reduction Keepdim Multidim0	success	2026-12-22T02:21:38Z	2026-12-22T02:32:47Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320594642	run-tests / Inductor / Test Inductor Ops Misc Shape C	success	2026-12-22T02:21:20Z	2026-12-22T02:26:42Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320594796	run-tests / Inductor / Test Inductor Ops Reduction Scalar	success	2026-12-22T02:21:23Z	2026-12-22T02:34:05Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320594889	run-tests / Inductor / Test Inductor Ops Reduction Keepdim Index Norm Eager	success	2026-12-22T02:21:22Z	2026-12-22T02:36:35Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320595020	run-tests / Inductor / Test Inductor Ops Pointwise	success	2026-12-22T02:20:49Z	2026-12-22T02:34:59Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320595127	run-tests / Inductor / Test Inductor Ops Reduction Keepdim Multidim1	success	2026-12-22T02:21:37Z	2026-12-22T02:27:18Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320595595	run-tests / Inductor / Test Inductor Ops Reduction Keepdim Singledim1	success	2026-12-22T02:21:28Z	2026-12-22T02:27:03Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320595686	run-tests / Inductor / Test Inductor Ops Reduction Keepdim Singledim0	success	2026-12-22T02:21:29Z	2026-12-22T02:27:37Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320595969	run-tests / Inductor / Logging, Provenance, Sdsc Logging +2 more (5)	success	2026-12-22T02:21:27Z	2026-12-22T02:23:47Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320596088	run-tests / Inductor / Test Moe Gemma4	success	2026-12-22T02:21:36Z	2026-12-22T02:29:51Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320596138	run-tests / Inductor / Test Package Cache Key	success	2026-12-22T02:21:28Z	2026-12-22T02:23:17Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320596161	run-tests / Inductor / Test Padding Matrix	success	2026-12-22T02:21:26Z	2026-12-22T02:23:14Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320596209	run-tests / Inductor / Loop Advance, Loop Index Advance, Sdpa Tiling +2 more (5)	success	2026-12-22T02:21:36Z	2026-12-22T02:30:31Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320596513	run-tests / Inductor / Test Pipeline Edits	success	2026-12-22T02:21:26Z	2026-12-22T02:23:51Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320596660	run-tests / Inductor / Test Rng	success	2026-12-22T02:21:36Z	2026-12-22T02:25:52Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320596662	run-tests / Inductor / Test Loop Input Copy Patch	success	2026-12-22T02:21:31Z	2026-12-22T02:23:41Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320596847	run-tests / Inductor / Test Scheduled Queries Parity	success	2026-12-22T02:21:39Z	2026-12-22T02:24:08Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320596915	run-tests / Inductor / Test Scheduled Queries	success	2026-12-22T02:21:35Z	2026-12-22T02:23:18Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320597708	run-tests / Inductor / Test View Ops	success	2026-12-22T02:21:36Z	2026-12-22T02:39:50Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320598007	run-tests / Inductor / Scaled Bmm Shapes, Scan Cache Spyre, Span Overflow Gate (3)	success	2026-12-22T02:21:32Z	2026-12-22T02:30:17Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320598031	run-tests / Inductor / Test Solver Size Bounds	success	2026-12-22T02:21:36Z	2026-12-22T02:23:15Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320598043	run-tests / Sharding / Test Sharding	success	2026-12-22T02:21:32Z	2026-12-22T02:24:56Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320598067	run-tests / Inductor / Test Sliding Window Attention	success	2026-12-22T02:21:27Z	2026-12-22T02:26:40Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320598100	run-tests / Inductor / For Each Tile, Indirect Access Scatter Paged Attn, Linear Attention +2 more (5)	failure	2026-12-22T03:07:52Z	2026-12-22T03:16:28Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320598218	run-tests / Inductor / Test Inductor Ops Misc Compute B	failure	2026-12-22T03:07:52Z	2026-12-22T03:23:55Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320598240	run-tests / Inductor / Test Split Multi Ops	success	2026-12-22T02:21:35Z	2026-12-22T02:23:47Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320598460	run-tests / Inductor / Test Shape Transition	success	2026-12-22T02:21:26Z	2026-12-22T02:23:33Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320598491	run-tests / Tensors / Coordinates, Dynamic Declaration, Eager Op Declared Dynamic +10 more (13)	success	2026-12-22T02:21:35Z	2026-12-22T02:27:47Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320599135	run-tests / Composite Address, Cpsat Table Lowering, Fake Tensor +9 more (12)	success	2026-12-22T02:21:29Z	2026-12-22T02:26:52Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320599214	run-tests / Test Lx Allocation Maps	success	2026-12-22T02:21:27Z	2026-12-22T02:22:42Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320599377	run-tests / Aot Compile Reuse Fx, Device Error Skip, Eager Compile Guards +13 more (16)	success	2026-12-22T02:21:39Z	2026-12-22T02:30:01Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320599527	run-tests / Allocator E2e, Async Compile, Collect Retry Suites +11 more (14)	success	2026-12-22T02:21:36Z	2026-12-22T02:38:53Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320599715	run-tests / Test Cpsat Table Lowering Solver	success	2026-12-22T02:21:39Z	2026-12-22T02:23:34Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320600079	run-tests / Derive Artifact Id, Gha Composite Action Manifests, Hw Diagnostics Scripts +7 more (10)	success	2026-12-22T02:21:28Z	2026-12-22T02:24:18Z	x86_64,spyre_pf_x0,linux,image_spyre_backend
+157320600137	run-tests / Test Thread Config	success	2026-12-22T02:21:33Z	2026-12-22T02:23:00Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320600148	run-tests / Test Dbo Opt Trace	success	2026-12-22T02:21:38Z	2026-12-22T02:22:21Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320602789	run-tests / Inductor / Restickify, Scratchpad Solver (2)	failure	2026-12-22T03:07:52Z	2026-12-22T03:18:17Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320636380	run-tests / Inductor / Test Attention Fusion Patch	success	2026-12-22T02:20:50Z	2026-12-22T02:22:20Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320642389	run-tests / Inductor / Test Bitwise Bits	success	2026-12-22T02:21:09Z	2026-12-22T02:22:34Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320644726	run-tests / Generate test matrix (regression)	success	2026-12-22T02:10:34Z	2026-12-22T02:10:42Z	ubuntu-latest
+157320646869	run-tests / Test Multi-Spyre Barrier	success	2026-12-22T02:20:24Z	2026-12-22T02:23:57Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157320656347	run-tests / Inductor / Active Count, Active Count E2e, Copy From D2d Offsets +13 more (16)	success	2026-12-22T02:20:52Z	2026-12-22T02:31:33Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320658703	run-tests / ${{ matrix.suite.name }} Spyre	skipped	2026-12-22T03:07:51Z	2026-12-22T02:20:01Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157320662702	run-tests / Test Multi-Spyre Setup	success	2026-12-22T02:20:13Z	2026-12-22T02:24:02Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157328780599	run-tests / Test matrix fan-in (60f88159a06d)	success	2026-12-22T03:24:04Z	2026-12-22T03:24:06Z	ubuntu-latest
+157328780605	run-tests / Collect suites for pod-level retry	success	2026-12-22T03:24:04Z	2026-12-22T03:24:10Z	ubuntu-latest
+157328909828	run-tests / Inductor / Restickify, Scratchpad Solver (2) (pod-level retry)	failure	2026-12-22T03:24:19Z	2026-12-22T03:33:54Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157328909853	run-tests / Inductor / Test Inductor Ops Misc Compute B (pod-level retry)	failure	2026-12-22T03:24:20Z	2026-12-22T03:40:04Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157336748744	run-tests / Test matrix result	failure	2026-12-22T03:40:12Z	2026-12-22T03:40:15Z	ubuntu-latest
+157336748768	run-tests / Report empty test suites	success	2026-12-22T03:40:12Z	2026-12-22T03:41:05Z	ubuntu-latest
+157337255133	Run Spyre unit tests	failure	2026-12-22T03:41:14Z	2026-12-22T03:41:16Z	ubuntu-latest
+157337255391	model-ops / Derive artifact identity	success	2026-12-22T03:41:19Z	2026-12-22T03:41:28Z	x86_64,spyre_pf_x0,linux,image_spyre_backend
+157337255666	model-ops / Generate test matrix (capability)	success	2026-12-22T03:41:15Z	2026-12-22T03:41:21Z	ubuntu-latest
+157337257902	model-ops / Build torch-spyre wheel (once)	skipped	2026-12-22T03:41:06Z	2026-12-22T03:41:05Z	x86_64,spyre_pf_x0,linux,image_spyre_backend
+157337383046	model-ops / Collect suites for pod-level retry (early)	success	2026-12-22T03:41:30Z	2026-12-22T05:12:57Z	ubuntu-latest
+157337383531	model-ops / Gemma 4 26B A4B IT Spyre	failure	2026-12-22T03:41:39Z	2026-12-22T03:50:46Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383533	model-ops / Granite 3.3 8B Instruct FMS Spyre	success	2026-12-22T03:41:34Z	2026-12-22T03:48:58Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383547	model-ops / Granite 3.3 8B Instruct Spyre	success	2026-12-22T03:41:39Z	2026-12-22T03:45:12Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383570	model-ops / all mpnet base v2 Spyre	success	2026-12-22T03:41:39Z	2026-12-22T03:45:36Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383578	model-ops / all MiniLM L6 v2 Spyre	success	2026-12-22T03:41:34Z	2026-12-22T03:44:30Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383581	model-ops / DistilBERT base uncased finetuned SST-2 Spyre	success	2026-12-22T03:41:34Z	2026-12-22T03:44:06Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383585	model-ops / BERT base NER Spyre	success	2026-12-22T03:41:50Z	2026-12-22T03:43:48Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383587	model-ops / GPT OSS 20B Spyre	failure	2026-12-22T03:41:50Z	2026-12-22T03:47:25Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383596	model-ops / Qwen 2.5 7B Spyre	failure	2026-12-22T03:41:34Z	2026-12-22T03:45:50Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383612	model-ops / Granite Multilingual Slate 270m Spyre	success	2026-12-22T03:41:39Z	2026-12-22T03:44:21Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383625	model-ops / RoBERTa large NER English Spyre	success	2026-12-22T03:41:45Z	2026-12-22T03:44:30Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383629	model-ops / Meta Llama 3.1 8B Instruct Spyre	success	2026-12-22T03:41:56Z	2026-12-22T03:45:07Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383641	model-ops / Gemma 4 12B Instruct Spyre	failure	2026-12-22T03:41:44Z	2026-12-22T03:48:20Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383642	model-ops / Ministral 3 14B Instruct 2512 Spyre	failure	2026-12-22T03:41:55Z	2026-12-22T03:45:22Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383643	model-ops / Mistral Small 3.2 24B Instruct 2506 Spyre	failure	2026-12-22T03:41:50Z	2026-12-22T03:47:21Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383645	model-ops / RoBERTa large MNLI Spyre	success	2026-12-22T03:41:55Z	2026-12-22T03:43:54Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383683	model-ops / Granite 4.1 8B Spyre	success	2026-12-22T03:41:45Z	2026-12-22T03:45:38Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383685	model-ops / Granite Multilingual Slate 153m Distrilled Spyre	success	2026-12-22T03:41:45Z	2026-12-22T03:44:30Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337383784	model-ops / CLIP ViT Base Patch32 Spyre	success	2026-12-22T03:41:50Z	2026-12-22T03:44:31Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157337384221	model-ops / Test matrix fan-in (738b7ec7f4c2)	success	2026-12-22T03:41:29Z	2026-12-22T03:41:32Z	ubuntu-latest
+157337385474	model-ops / matrix.suite.name	skipped	2026-12-22T03:41:21Z	2026-12-22T03:41:21Z	x86_64,spyre_pf_x2,linux,image_spyre_backend
+157337443870	model-ops / Perf benchmark	skipped	2026-12-22T03:41:28Z	2026-12-22T03:41:28Z	x86_64,spyre_pf_x1,linux,image_spyre_backend
+157381893113	model-ops / Collect suites for pod-level retry	success	2026-12-22T05:13:07Z	2026-12-22T05:13:12Z	ubuntu-latest
+157381895826	model-ops / ${{ matrix.suite.name }} (pod-level retry)	skipped	2026-12-22T05:12:58Z	2026-12-22T05:12:58Z	
+157382018110	model-ops / Report empty test suites	success	2026-12-22T05:13:22Z	2026-12-22T05:14:21Z	ubuntu-latest
+157382018256	model-ops / Test matrix result	success	2026-12-22T05:13:23Z	2026-12-22T05:13:25Z	ubuntu-latest
+157382019733	model-ops / ${{ matrix.suite.name }} (pod-level retry)	skipped	2026-12-22T05:13:13Z	2026-12-22T05:13:13Z	

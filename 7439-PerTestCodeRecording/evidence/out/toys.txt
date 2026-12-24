@@ -1,0 +1,37 @@
+## fork
+3.12.13 child as RFC (no re-arm): child saw []
+3.12.13 child re-armed: child saw ['root_shared']
+## resume
+3.12.13 PY_START: context1 context1=['root_gen', 'root_helper'] context2=[]
+3.12.13 PY_START|PY_RESUME: context1 context1=['root_gen', 'root_helper'] context2=['root_gen']
+## rearm
+3.12.13 rearm=local: per context [['root_a', 'root_b'], ['root_a', 'root_b'], ['root_a', 'root_b']]; FIRST fired in-root=2 out-of-root=2
+3.12.13 rearm=restart: per context [['root_a', 'root_b'], ['root_a', 'root_b'], ['root_a', 'root_b']]; FIRST fired in-root=6 out-of-root=6
+## rearm_cost
+local    out=10000 in=1000: 0.40 ms/context, unmonitored 0.24 ms/context
+local    out=50000 in=1000: 1.37 ms/context, unmonitored 1.17 ms/context
+restart  out=10000 in=1000: 1.14 ms/context, unmonitored 0.25 ms/context
+restart  out=50000 in=1000: 4.90 ms/context, unmonitored 1.29 ms/context
+## osexit
+as RFC: child record written: False
+wrapped: child record written: True
+## order
+3.12.13
+forward {'test_a': ['root_body', 'root_cached'], 'test_b': []}
+reverse {'test_b': ['root_body', 'root_cached'], 'test_a': []}
+## fault
+off  : exit    0  2 passed in 0.00s
+raise: exit    0  2 passed in 0.00s
+segv : exit  -11  .
+## weak_child
+-c pass      child recorded: True
+-I -c pass   child recorded: False
+children the audit hook flagged weak: [['-I', '-c', 'pass']]
+## dynamo_inline
+eager: ['root_f', 'root_helper']
+compiled 1st: ['root_f']
+compiled 2nd: ['root_f']
+with the Dynamo read hook
+eager: ['root_f', 'root_helper']
+compiled 1st: ['root_f', 'root_f', 'root_helper']
+compiled 2nd: ['root_f']

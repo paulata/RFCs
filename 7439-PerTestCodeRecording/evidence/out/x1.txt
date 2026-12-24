@@ -1,0 +1,107 @@
+# X1 raw output. Workload: python -m pytest -p x1_inroot -q tests/inductor/test_building_blocks.py --cpu-compile (cwd tests/inductor), 0 cards, 3 repeats per mode
+mode=off rep=1 seen=0 a=0 b=0 tests=74 rearmed_med=0 rearmed_max=0 rearm_s_med=0.0 rearm_s_total=0.0 test_dur_s_total=1.302 session_wall_s=7.352
+mode=off rep=2 seen=0 a=0 b=0 tests=74 rearmed_med=0 rearmed_max=0 rearm_s_med=0.0 rearm_s_total=0.0 test_dur_s_total=1.299 session_wall_s=7.32
+mode=off rep=3 seen=0 a=0 b=0 tests=74 rearmed_med=0 rearmed_max=0 rearm_s_med=0.0 rearm_s_total=0.0 test_dur_s_total=1.3 session_wall_s=7.324
+mode=rfc rep=1 seen=23975 a=12100 b=488 tests=74 rearmed_med=244 rearmed_max=276 rearm_s_med=0.0002163 rearm_s_total=0.016202 test_dur_s_total=1.59 session_wall_s=7.924
+mode=rfc rep=2 seen=23975 a=12100 b=488 tests=74 rearmed_med=244 rearmed_max=276 rearm_s_med=0.000216 rearm_s_total=0.016221 test_dur_s_total=1.598 session_wall_s=8.002
+mode=rfc rep=3 seen=23975 a=12100 b=488 tests=74 rearmed_med=244 rearmed_max=276 rearm_s_med=0.0002133 rearm_s_total=0.015971 test_dur_s_total=1.545 session_wall_s=8.012
+mode=fixed rep=1 seen=23975 a=12100 b=488 tests=74 rearmed_med=6 rearmed_max=12 rearm_s_med=1.38e-05 rearm_s_total=0.001052 test_dur_s_total=1.321 session_wall_s=7.747
+mode=fixed rep=2 seen=23975 a=12100 b=488 tests=74 rearmed_med=6 rearmed_max=12 rearm_s_med=1.36e-05 rearm_s_total=0.001023 test_dur_s_total=1.289 session_wall_s=7.743
+mode=fixed rep=3 seen=23975 a=12100 b=488 tests=74 rearmed_med=6 rearmed_max=12 rearm_s_med=1.38e-05 rearm_s_total=0.001054 test_dur_s_total=1.329 session_wall_s=7.722
+git_root = /home/senuser/torch-spyre/torch-spyre/torch-spyre
+pkg_dirs = ['/home/senuser/torch-spyre/torch-spyre/torch-spyre/.venv/lib64/python3.12/site-packages/torch_spyre']
+roots_a = ['/home/senuser/torch-spyre/torch-spyre/torch-spyre', '/home/senuser/torch-spyre/torch-spyre/torch-spyre/.venv/lib64/python3.12/site-packages/torch_spyre']
+real_roots = ['/home/senuser/torch-spyre/torch-spyre/torch-spyre', '/home/senuser/torch-spyre/torch-spyre/torch-spyre/.venv/lib/python3.12/site-packages/torch_spyre']
+a_files = 2691
+b_files = 109
+a_site_packages_lib_vs_lib64 = [0, 12065]
+sys_path = ['/home/senuser/torch-spyre/torch-spyre/torch-spyre/tests/inductor', '/home/senuser/torch-spyre/torch-spyre/torch-spyre/tests', '/home/senuser/torch-spyre/torch-spyre/torch-spyre', '/home/senuser/torch-spyre/torch-spyre/torch-spyre/tests/inductor', '/home/senuser/x1', '/usr/lib64/python312.zip', '/usr/lib64/python3.12', '/usr/lib64/python3.12/lib-dynload', '/home/senuser/torch-spyre/torch-spyre/torch-spyre/.venv/lib64/python3.12/site-packages', '/home/senuser/torch-spyre/torch-spyre/torch-spyre/.venv/lib/python3.12/site-packages']
+a_by_pkg (all):
+    6361 site-packages/torch
+    1612 site-packages/sympy
+     784 site-packages/pandas
+     604 site-packages/_pytest
+     454 site-packages/networkx
+     453 site-packages/torch_spyre
+     386 site-packages/jinja2
+     317 site-packages/numpy
+     230 site-packages/yaml
+     217 site-packages/regex
+     188 site-packages/mpmath
+      97 site-packages/filelock
+      73 site-packages/typing_extensions
+      73 site-packages/dateutil
+      54 site-packages/execnet
+      45 site-packages/torchgen
+      44 site-packages/pluggy
+      32 checkout/tests
+      32 site-packages/six
+      16 site-packages/xdist
+      15 site-packages/ortools
+       6 site-packages/markupsafe
+       3 checkout/conftest.py
+       2 site-packages/_distutils_hack
+       2 site-packages/functorch
+b_by_pkg (all):
+     453 site-packages/torch_spyre
+      32 checkout/tests
+       3 checkout/conftest.py
+# CI-path attempt (bash tests/run_test.sh <building_blocks config> --cpu-compile -vvv -s), 0 cards:
+off ['collected 0 items / 1 error'] ['[torch_oot_device_tests_run] Totals: 2 tests (0 passed, 0 failed, 2 error, 0 skipped, 0 xpassed, 0 xfailed)']
+rfc ['collected 0 items / 1 error'] ['[torch_oot_device_tests_run] Totals: 2 tests (0 passed, 0 failed, 2 error, 0 skipped, 0 xpassed, 0 xfailed)']
+fixed ['collected 0 items / 1 error'] ['[torch_oot_device_tests_run] Totals: 2 tests (0 passed, 0 failed, 2 error, 0 skipped, 0 xpassed, 0 xfailed)']
+
+# CARD RUN. 1 Spyre card (ibm.com/spyre_pf: 1), same image digest and layout.
+# Command, once per mode, order off -> rfc -> fixed, fresh TMPDIR and TORCHINDUCTOR_CACHE_DIR per run:
+#   PYTHONPATH=<x1 dir> X1_MODE=$m X1_OUT=card-$m.json PYTEST_ADDOPTS='-p x1_inroot' \
+#     bash tests/run_test.sh tests/configs/torch_spyre_tests/inductor/test_building_blocks_config.yaml --parallel --cpu-compile -vvv -s
+# (--parallel as in CI; with 1 card run_test.sh falls back to serial, one pytest process)
+summary: off rc=0 wall_s=324
+summary: rfc rc=0 wall_s=323
+summary: fixed rc=0 wall_s=323
+summary: DONE
+mode=off seen=0 a=0 b=0 a_files=0 b_files=0 tests=74 rearmed_med=0 rearmed_max=0 rearmed_sum=0 rearm_s_med=0.0 rearm_s_total=0.0 test_dur_s_total=313.14 session_wall_s=320.966 lib_vs_lib64=[0, 0]
+   [torch_oot_device_tests_run] Totals: 74 tests (72 passed, 0 failed, 0 error, 2 skipped, 0 xpassed, 0 xfailed)
+mode=rfc seen=44702 a=24510 b=3809 a_files=3031 b_files=152 tests=74 rearmed_med=6735 rearmed_max=8298 rearmed_sum=454703 rearm_s_med=0.0106723 rearm_s_total=1.01155 test_dur_s_total=311.383 session_wall_s=319.382 lib_vs_lib64=[0, 24107]
+   [torch_oot_device_tests_run] Totals: 74 tests (72 passed, 0 failed, 0 error, 2 skipped, 0 xpassed, 0 xfailed)
+mode=fixed seen=44699 a=24507 b=3809 a_files=3031 b_files=152 tests=74 rearmed_med=1871 rearmed_max=2374 rearmed_sum=131383 rearm_s_med=0.0035642 rearm_s_total=0.243936 test_dur_s_total=313.425 session_wall_s=320.553 lib_vs_lib64=[0, 24104]
+   [torch_oot_device_tests_run] Totals: 74 tests (72 passed, 0 failed, 0 error, 2 skipped, 0 xpassed, 0 xfailed)
+card a_by_pkg (all, mode=rfc run):
+   13243 site-packages/torch
+    3406 site-packages/torch_spyre
+    2761 site-packages/sympy
+     784 site-packages/pandas
+     627 site-packages/_pytest
+     454 site-packages/networkx
+     400 checkout/tests
+     386 site-packages/jinja2
+     369 site-packages/pydantic
+     358 site-packages/numpy
+     232 site-packages/yaml
+     227 site-packages/mpmath
+     218 site-packages/regex
+     180 site-packages/setuptools
+     151 site-packages/filelock
+     105 site-packages/pydantic_core
+      82 site-packages/torchgen
+      75 site-packages/typing_extensions
+      73 site-packages/dateutil
+      66 site-packages/packaging
+      59 site-packages/ortools
+      54 site-packages/execnet
+      45 site-packages/pluggy
+      35 site-packages/psutil
+      32 site-packages/six
+      23 site-packages/annotated_types
+      17 site-packages/_distutils_hack
+      16 site-packages/xdist
+      13 site-packages/typing_inspection
+       6 site-packages/markupsafe
+       6 site-packages/expecttest
+       3 checkout/conftest.py
+       2 site-packages/functorch
+       2 site-packages/pygments
+card b_by_pkg (all):
+    3406 site-packages/torch_spyre
+     400 checkout/tests
+       3 checkout/conftest.py
